@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn how Halawa Crush handles guest saves, optional accounts, data retention and deletion.">
+  <title>Halawa Crush Privacy Policy</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <img src="halawa-crush.png" alt="" width="120" height="120">
+    <h1>Halawa Crush Privacy Policy</h1>
+    <p>Effective 2026-12-24.</p>
+    <nav aria-label="Site navigation"><a href="index.html">Support</a></nav>
+  </header>
+  <main>
+    <section aria-labelledby="guest">
+      <h2 id="guest">Playing as a guest</h2>
+      <p>You can play without an account or an internet connection. The app stores your progress, settings and in-progress puzzle locally on your device. It does not upload guest progress unless you choose to link it to an account. You can manage any save files you export separately.</p>
+    </section>
+    <section aria-labelledby="cloud">
+      <h2 id="cloud">Optional accounts and cloud saves</h2>
+      <p>If you create an account, Google Firebase Authentication handles your email address, password authentication and password reset requests, and assigns your account a unique ID. The app does not store your password in the game-save database.</p>
+      <p>Cloud Firestore in Montréal, Canada, stores gameplay records associated with your account ID: level progress, puzzle checkpoints, scores, rewards, lives, boosters and their associated identifiers and times. These records let the app restore your games and reconcile progress across devices. If you link a guest save, the service records its randomly generated guest identifier to prevent a second transfer. Your cloud saves are not shared with other players.</p>
+      <p>Firebase processes requests and may handle technical or diagnostic information needed to operate and protect its services. For details about how Google handles Firebase data, see <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>. Halawa Crush does not include advertising, cross-app tracking, Google Analytics or Crashlytics. The support site uses no analytics, advertising scripts or embedded trackers. Its hosting provider may keep ordinary security logs, such as visitor IP addresses.</p>
+    </section>
+    <section aria-labelledby="deletion">
+      <h2 id="deletion">Retention and deletion</h2>
+      <p>Your account and cloud progress remain available until you delete the account. To delete it, sign in and choose <strong>Home → Account → Delete account</strong>, then confirm with your password. The app locks cloud writes, removes your saves and finishes by deleting the Firebase sign-in. If interrupted, return to Account to finish the request.</p>
+      <p>To prevent old sessions from writing again, the service keeps a deletion marker with the former account ID and timestamps. A previous guest link is reduced to an opaque identifier and a flag that prevents it from being used again; it no longer contains your account ID. These records do not contain your email address or gameplay progress.</p>
+      <p>Deletion clears the account slot on the device used to delete it. Other devices may retain offline copies in an isolated slot; deletion does not remotely wipe devices or exported files. Your independent guest slot is unaffected. You can remove local app data by deleting the app, after exporting any guest save you wish to keep.</p>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">Support and privacy questions</h2>
+      <p>Email <a href="mailto:omarelasfaregy17@gmail.com">omarelasfaregy17@gmail.com</a> to ask about your data or get help with an account or deletion. We use the information you send to respond to your request. The app does not ask for a date of birth. If you believe a child provided information that should be removed, please contact us.</p>
+    </section>
+  </main>
+</body>
+</html>
